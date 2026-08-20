@@ -1,5 +1,5 @@
 ---
-name: image-and-video
+name: 11-image-and-video
 description: Generate images and videos from text prompts and reference media using the ElevenLabs Image & Video API (flows). Use when creating AI images, generating or animating video clips, editing images with masks or reference photos, building image-to-video pipelines, lip-syncing a character image to audio, or collecting results via polling or webhooks.
 license: MIT
 compatibility: Requires internet access and an ElevenLabs API key (ELEVENLABS_API_KEY). API access requires a Pro plan or above.
