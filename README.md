@@ -27,6 +27,7 @@ npx skills add draht-dev/skills --list
 | # | Skill | Description |
 |---|-------|-------------|
 | 11 | [`11-image-and-video`](skills/11-image-and-video) | Generate images and videos from text prompts and reference media using the ElevenLabs Image & Video API (flows). Image-to-video pipelines, mask edits, lip-sync, polling and webhook collection. Requires `ELEVENLABS_API_KEY` (Pro plan or above). |
+| 12 | [`12-hackathon-radar`](skills/12-hackathon-radar) | Find new hackathons a user can join, online or in person within train reach, filtered by themes, deduplicated against past reports, with dates, deadlines, prizes and travel time. Configurable regions, themes, sources and output language. Never registers the user. |
 
 ## Layout
 
