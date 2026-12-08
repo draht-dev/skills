@@ -1,5 +1,5 @@
 ---
-name: 12-hackathon-radar
+name: hackathon-radar
 description: Find new upcoming hackathons a user can actually join, online or in person within reach by train, filtered by their themes, deduplicated against everything already reported, and reported as a short list with dates, deadlines, prizes and travel time. Use when the user asks for hackathons to join, wants a recurring hackathon scan, or asks what is new since the last report. Never registers the user for anything.
 license: MIT
 compatibility: Requires web search and page fetching. A shell with curl helps for JSON APIs (Luma). Works on any agent host; scheduling is optional.
